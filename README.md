@@ -34,6 +34,12 @@ Le portfolio contient cinq pages :
 - Fenêtre modale présentant le profil GitHub.
 - Formulaire de contact avec message de confirmation.
 
+## Prérequis
+
+- Node.js (version 20 ou supérieure)
+- npm
+- Un navigateur web
+
 ## Installation du projet
 
 Pour lancer le projet en local :
