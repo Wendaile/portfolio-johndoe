@@ -1,16 +1,48 @@
-# React + Vite
+# Portfolio professionnel – John Doe
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Présentation du projet
 
-Currently, two official plugins are available:
+Ce projet consiste à réaliser un portfolio professionnel avec React et Bootstrap dans le cadre d'un projet scolaire.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Il permet de présenter les compétences, les services et les réalisations d'un développeur web.
 
-## React Compiler
+## Technologies utilisées
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- React Router
+- Vite
 
-## Expanding the Oxlint configuration
+## Pages du site
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Le portfolio contient cinq pages :
+
+- **Accueil** : présentation et compétences.
+- **Services** : présentation des services proposés.
+- **Réalisations** : galerie de six projets.
+- **Contact** : formulaire de contact.
+- **Mentions légales** : informations légales.
+
+## Fonctionnalités
+
+- Navigation entre les différentes pages.
+- Menu responsive adapté aux mobiles.
+- Effets visuels au survol des cartes.
+- Fenêtre modale présentant le profil GitHub.
+- Formulaire de contact avec message de confirmation.
+
+## Installation du projet
+
+Pour lancer le projet en local :
+
+```bash
+npm install
+npm run dev
+```
+
+## Auteur
+
+Projet scolaire réalisé par Wendy.
